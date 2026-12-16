@@ -3,7 +3,7 @@
 
 package:
   name: r-osfr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac78ff916bbcf0eec13bbb23d7555537c49a6b54763fed229f4bdc48a179733d
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
